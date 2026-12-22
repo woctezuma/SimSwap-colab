@@ -7,13 +7,13 @@ The goal of this repository is to provide a Colab notebook to apply SimSwap [1] 
 -   Run [`SimSwap_images.ipynb`][colab-notebook-simswap-images] to apply SimSwap to images.
 [![Open In Colab][colab-badge]][colab-notebook-simswap-images]
 
--   Run [`gpen/SimSwap_images.ipynb`][colab-notebook-simswap-images-gpen] to apply SimSwap and GPEN [2] to images.
+-   Run [`SimSwap_images.ipynb`][colab-notebook-simswap-images-gpen] from the `gpen` branch to apply SimSwap and GPEN [2] to images.
 [![Open In Colab][colab-badge]][colab-notebook-simswap-images-gpen]
 
 -   Run [`SimSwap_videos.ipynb`][colab-notebook-simswap-videos] to apply SimSwap to GIF images/videos.
 [![Open In Colab][colab-badge]][colab-notebook-simswap-videos]
 
--   Run [`gpen/SimSwap_videos.ipynb`][colab-notebook-simswap-videos-gpen] to apply SimSwap and GPEN to GIF images/videos.
+-   Run [`SimSwap_videos.ipynb`][colab-notebook-simswap-videos-gpen] from the `gpen` branch to apply SimSwap and GPEN to GIF images/videos.
 [![Open In Colab][colab-badge]][colab-notebook-simswap-videos-gpen]
 
 # Results
